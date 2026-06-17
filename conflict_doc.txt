@@ -1,1 +1,2 @@
 This is the conflict text from the featureBranch
+This is a conflict text from the main
