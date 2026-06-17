@@ -1,1 +1,1 @@
-this is the sample text for rebase in main
+this is the sample text for rebase from newBranch
